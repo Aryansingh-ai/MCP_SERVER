@@ -1,0 +1,15 @@
+{
+    "mcpServers":{
+        "weather": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--with",
+        "mcp[cli]",
+        "mcp",
+        "run",
+        "C:\\Users\\aryan\\OneDrive\\Documents\\Data and Machine\\MCP_SERVERS\\server\\weather.py"
+      ]
+    }
+}
+}
